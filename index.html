@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- under maintenance mode -->
+  <!-- <meta http-equiv="refresh" content="0;url=maintenance.html">   -->
+
+  <title>Sudip | Portfolio</title>
+
+  <!-- font awesome link -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+  <!-- fab icon add -->
+  <link rel="icon" type="image/png"
+    href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_DXYMOFoszmpLZsiuxXAlOw_MOonmadmehA&s">
+
+  <!-- <link rel="apple-touch-icon" href="./img/favicon.png">
+<meta name="theme-color" content="#14b8a6"> -->
+
+  <!-- custom css link -->
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="#home" class="logo">Sudip<span>'s Portfolio</span></a>
+      <!-- <a href="#home"><img src="./img/সুদীপ Portfolio.png" alt="navimg" height="90px"></a> -->
+      <ul class="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact Me</a></li>
+        <li>
+        <li>
+          <button id="themeToggle" class="theme-toggle">🌙</button>
+        </li>
+        <a href="tel:+918617897385" class="nav-cta">
+          Call Now
+        </a>
+        </li>
+      </ul>
+      <div class="menu-toggle" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#home" onclick="toggleMenu()">Home</a>
+      <a href="#about" onclick="toggleMenu()">About</a>
+      <a href="#projects" onclick="toggleMenu()">Projects</a>
+      <a href="#services" onclick="toggleMenu()">Services</a>
+      <a href="#contact" onclick="toggleMenu()">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-badge">Available for Freelance</span>
+        <h1>Hi, I'm <span>Sudip</span><br>Kumar Mandal</h1>
+
+
+        <!-- Element to contain animated typing -->
+        <h2> <span id="element"></span></h2>
+
+
+        <p>Hi, I’m a Web Developer
+          I build clean, responsive, and user-friendly websites. Let's build
+          something amazing together.</p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn-primary">View My Work →</a>
+          <a href="#contact" class="btn-secondary">Get In Touch</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat">
+            <div class="stat-number">5<span>+</span></div>
+            <div class="stat-label">Years Experience</div>
+          </div>
+          <div class="stat">
+            <div class="stat-number">100<span>+</span></div>
+            <div class="stat-label">Projects Completed</div>
+          </div>
+          <div class="stat">
+            <div class="stat-number">50<span>+</span></div>
+            <div class="stat-label">Happy Clients</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="./img/m.png" alt="John Doe" class="profile-pic">
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-content">
+        <div class="about-image">
+          <img src="./img/sudip.png" alt="About Me">
+          <div class="experience-badge">
+            <span class="number">5+</span>
+            <span class="text">Years Experience</span>
+          </div>
+        </div>
+        <div class="about-text">
+          <span class="section-tag">About Me</span>
+          <h2>A Passionate Developer Creating Digital Excellence</h2>
+          <p>I'm a full-stack developer based in New York with a passion for creating beautiful, functional, and
+            user-centered digital experiences. With 5+ years of experience in web development, I specialize in building
+            scalable applications.</p>
+          <p>My approach combines clean code architecture with modern design principles to deliver solutions that not
+            only look great but perform exceptionally. I believe in continuous learning and staying updated with the
+            latest technologies.</p>
+
+          <div class="hero-buttons">
+            <a href="./img/Admission Receipt.pdf" class="btn-primary" download="Sudip_CV.pdf"> Download CV</a>
+            <a href="#contact" class="btn-secondary">View Skill's</a>
+          </div>
+
+          <div class="skills-list">
+            <span class="skill-tag">Html</span>
+            <span class="skill-tag">Css</span>
+            <span class="skill-tag">javaScript</span>
+            <span class="skill-tag">BoosTap</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">Django</span>
+            <span class="skill-tag">My-Sql</span>
+            <span class="skill-tag">WordPress</span>
+            <span class="skill-tag">Figma</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Portfolio</span>
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-desc">A selection of my recent work showcasing creative solutions and technical expertise.</p>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-image">
+            <img src="./img/e-com.jpg" alt="E-commerce Platform">
+          </div>
+          <div class="project-info">
+            <span class="project-category">Web Development</span>
+            <h3>E-Commerce Platform</h3>
+            <p>Full-stack online store with payment integration</p>
+            <div class="project-tags">
+              <span class="project-tag">React</span>
+              <span class="project-tag">Node.js</span>
+              <span class="project-tag">Stripe</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-image">
+            <img src="./img/fitness.jpg" alt="Mobile App">
+          </div>
+          <div class="project-info">
+            <span class="project-category">Mobile App</span>
+            <h3>Fitness Tracker</h3>
+            <p>Cross-platform fitness and health tracking app</p>
+            <div class="project-tags">
+              <span class="project-tag">React Native</span>
+              <span class="project-tag">Firebase</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-image">
+            <img src="./img/dashbord.jpg" alt="Dashboard">
+          </div>
+          <div class="project-info">
+            <span class="project-category">Dashboard</span>
+            <h3>Analytics Dashboard</h3>
+            <p>Real-time data visualization platform</p>
+            <div class="project-tags">
+              <span class="project-tag">Vue.js</span>
+              <span class="project-tag">D3.js</span>
+              <span class="project-tag">Python</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-image">
+            <img src="./img/social-network.jpg" alt="Social App">
+          </div>
+          <div class="project-info">
+            <span class="project-category">Social Media</span>
+            <h3>Social Network</h3>
+            <p>Community platform with real-time chat</p>
+            <div class="project-tags">
+              <span class="project-tag">Next.js</span>
+              <span class="project-tag">Socket.io</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-image">
+            <img src="./img/ai.jpg" alt="AI Chatbot">
+          </div>
+          <div class="project-info">
+            <span class="project-category">AI/ML</span>
+            <h3>AI Assistant</h3>
+            <p>Intelligent chatbot with natural language processing</p>
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">TensorFlow</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-card">
+          <div class="project-image">
+            <img src="./img/brand-portfolio.jpg" alt="Portfolio">
+          </div>
+          <div class="project-info">
+            <span class="project-category">Design</span>
+            <h3>Brand Portfolio</h3>
+            <p>Creative agency portfolio website</p>
+            <div class="project-tags">
+              <span class="project-tag">GSAP</span>
+              <span class="project-tag">Three.js</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I Do</span>
+        <h2 class="section-title">My Services</h2>
+        <p class="section-desc">Comprehensive digital solutions tailored to bring your vision to life.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">🎨</div>
+          <h3>UI/UX Design</h3>
+          <p>Creating intuitive and visually stunning user interfaces</p>
+          <ul class="service-features">
+            <li>User Research</li>
+            <li>Wireframing</li>
+            <li>Prototyping</li>
+            <li>Visual Design</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">💻</div>
+          <h3>Web Development</h3>
+          <p>Building responsive and performant web applications</p>
+          <ul class="service-features">
+            <li>Frontend Development</li>
+            <li>Backend APIs</li>
+            <li>Database Design</li>
+            <li>Performance Optimization</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">📱</div>
+          <h3>Mobile Apps</h3>
+          <p>Cross-platform mobile applications for iOS and Android</p>
+          <ul class="service-features">
+            <li>React Native</li>
+            <li>Native Integration</li>
+            <li>Push Notifications</li>
+            <li>App Store Deployment</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">⚡</div>
+          <h3>API Development</h3>
+          <p>Scalable and secure RESTful API services</p>
+          <ul class="service-features">
+            <li>REST APIs</li>
+            <li>GraphQL</li>
+            <li>Authentication</li>
+            <li>Documentation</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">☁️</div>
+          <h3>Cloud Solutions</h3>
+          <p>Cloud infrastructure and deployment strategies</p>
+          <ul class="service-features">
+            <li>AWS/GCP/Azure</li>
+            <li>CI/CD Pipelines</li>
+            <li>Serverless</li>
+            <li>Monitoring</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🤖</div>
+          <h3>AI Integration</h3>
+          <p>Integrating AI and machine learning capabilities</p>
+          <ul class="service-features">
+            <li>Chatbots</li>
+            <li>NLP Solutions</li>
+            <li>Recommendation Systems</li>
+            <li>Data Analysis</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-content">
+        <div class="contact-info">
+          <span class="section-tag">Get In Touch</span>
+          <h2>Let's Work Together</h2>
+          <p>Have a project in mind? I'd love to hear about it. Let's discuss how we can bring your ideas to life.</p>
+
+          <div class="contact-item">
+            <div class="contact-item-icon">✉️</div>
+            <div>
+              <h4>Email</h4>
+              <p>sudipkumarm92@gmail.com</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item-icon">📍</div>
+            <div>
+              <h4>Location</h4>
+              <p>Khirpai, West Bengal</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-item-icon">📞</div>
+            <div>
+              <h4>Phone</h4>
+              <p>+91 8617897385</p>
+            </div>
+          </div>
+
+          <div class="social-links">
+
+            <a href="https://wa.link/9gzbvc" target="_blank" class="social-link">
+              <i class="fab fa-whatsapp"></i>
+            </a>
+
+            <a href="https://facebook.com/" target="_blank" class="social-link">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+
+            <a href="https://www.linkedin.com/in/sudip-kumar-mandal-9335683a7/" target="_blank" class="social-link">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+
+            <a href="https://instagram.com/" target="_blank" class="social-link">
+              <i class="fab fa-instagram"></i>
+            </a>
+
+            <a href="https://youtube.com/" target="_blank" class="social-link">
+              <i class="fab fa-youtube"></i>
+            </a>
+
+          </div>
+        </div>
+
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" placeholder="Sudip Kumar Mandal" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" placeholder="sudip@example.com" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" placeholder="Project Discussion" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="form-submit">Send Message →</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- . AI chatbot integration -->
+
+  <!-- CHAT TOGGLE BUTTON (ROUND) -->
+  <div id="chat-toggle">
+    <div class="chat-ring">
+      <div class="chat-inner">🤖</div>
+    </div>
+  </div>
+
+  <!-- CHATBOX -->
+  <div id="chatbot">
+    <div id="chat-header">
+      🔴 Personal 'AI' Assistant 🙂
+      <span id="close-chat">✖</span>
+    </div>
+
+    <div id="chat-body"></div>
+
+    <div class="chat-input-area">
+      <input id="chat-input" placeholder="Ask something..." />
+    </div>
+  </div>
+
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <div class="logo">Sudip<span>'s Portfolio</span></div>
+          <p>Building digital experiences that make a difference. Let's create something amazing together.</p>
+        </div>
+        <div class="footer-links">
+          <h4><i class="fa-solid fa-link"></i> &nbsp; Quick Links</h4>
+          <ul>
+            <li> <i class="fa-solid fa-angle-right"></i> &nbsp; <a href="#home">Home</a></li>
+            <li><i class="fa-solid fa-angle-right"></i> &nbsp; <a href="#about">About</a></li>
+            <li><i class="fa-solid fa-angle-right"></i> &nbsp; <a href="#projects">Projects</a></li>
+            <li><i class="fa-solid fa-angle-right"></i> &nbsp; <a href="#services">Services</a></li>
+            <li><i class="fa-solid fa-angle-right"></i> &nbsp; <a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4><i class="fa-brands fa-audible"></i> &nbsp; Services</h4>
+          <ul>
+            <li><i class="fa-solid fa-angle-right"></i> &nbsp; <a href="#">Web Development</a></li>
+            <li><i class="fa-solid fa-angle-right"></i> &nbsp; <a href="#">Mobile Apps</a></li>
+            <li><i class="fa-solid fa-angle-right"></i> &nbsp; <a href="#">UI/UX Design</a></li>
+            <li><i class="fa-solid fa-angle-right"></i> &nbsp; <a href="#">API Development</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4><i class="fa-solid fa-users"></i> &nbsp; Contact Me</h4>
+          <ul>
+            <li><i class="fa-solid fa-envelope-circle-check"></i> &nbsp; <a
+                href="mailto:sudipkumarm92@gmail.com">sudipkumarm92@gmail.com</a></li>
+            <li><i class="fa-solid fa-phone"></i> &nbsp; <a href="tel:+918617897385">+91 8617897385</a></li>
+            <li><i class="fa-solid fa-address-book"></i> &nbsp; <a href="#">Khirpai, West Bengal</a></li>
+          </ul>
+
+          <div class="footer-social">
+            <a href="https://wa.link/9gzbvc" target="_blank">
+              <i class="fab fa-whatsapp"></i>
+            </a>
+
+            <a href="https://facebook.com/" target="_blank">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+
+            <a href="https://www.linkedin.com/in/sudip-kumar-mandal-9335683a7/" target="_blank">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+
+            <a href="https://instagram.com/" target="_blank">
+              <i class="fab fa-instagram"></i>
+            </a>
+
+            <a href="https://youtube.com/" target="_blank">
+              <i class="fab fa-youtube"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Sudip Kumar Mandal. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  
+  <!-- massage success popup box -->
+
+  <div id="successPopup" class="success-popup">
+    <div class="popup-box">
+      <div class="checkmark">✓</div>
+      <h3>Message Sent Successfully!</h3>
+      <p>Thank you for contacting me.</p>
+      <button onclick="closePopup()">OK</button>
+    </div>
+  </div>
+
+  <!-- mouse carouser effect -->
+  <div class="custom-cursor"></div>
+  <div class="cursor-dot"></div>
+
+
+  <!-- Typed.js library -->
+  <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+  <script src="./script.js"></script>
+</body>
+
+</html>

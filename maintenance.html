@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maintenance Mode</title>
+  
+  <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  height: 100vh;
+  overflow: hidden;
+  background: #0b0f1a;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Animated gradient blobs */
+.bg span {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  filter: blur(100px);
+  opacity: 0.5;
+  animation: float 10s infinite ease-in-out;
+}
+
+.bg span:nth-child(1) {
+  background: #6c5ce7;
+  top: 10%;
+  left: 20%;
+}
+
+.bg span:nth-child(2) {
+  background: #00cec9;
+  bottom: 10%;
+  right: 20%;
+}
+
+.bg span:nth-child(3) {
+  background: #fd79a8;
+  top: 50%;
+  left: 60%;
+}
+
+@keyframes float {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-40px); }
+}
+
+/* Card */
+.container {
+  position: relative;
+  z-index: 2;
+}
+
+.card {
+  width: 420px;
+  padding: 35px;
+  text-align: center;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 20px;
+  backdrop-filter: blur(20px);
+  box-shadow: 0 20px 80px rgba(0,0,0,0.6);
+}
+
+/* Badge */
+.badge {
+  display: inline-block;
+  padding: 6px 12px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 50px;
+  font-size: 12px;
+  margin-bottom: 15px;
+}
+
+/* Text */
+h1 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 14px;
+  opacity: 0.8;
+  margin-bottom: 25px;
+}
+
+/* Countdown */
+.countdown {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.countdown div {
+  background: rgba(255,255,255,0.08);
+  padding: 10px;
+  border-radius: 10px;
+  width: 70px;
+}
+
+.countdown span {
+  font-size: 18px;
+  font-weight: bold;
+  display: block;
+}
+
+.countdown small {
+  font-size: 10px;
+  opacity: 0.7;
+}
+
+/* Subscribe */
+.subscribe {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.subscribe input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+}
+
+.subscribe button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 10px;
+  background: #6c5ce7;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.subscribe button:hover {
+  background: #5a4bd6;
+}
+
+.status {
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+/* Toast */
+#toast {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #00b894;
+  padding: 12px 18px;
+  border-radius: 10px;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: 0.4s;
+}
+#toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+  </style>
+
+</head>
+<body>
+
+  <!-- Animated Background -->
+  <div class="bg">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <div class="container">
+
+    <div class="card">
+
+      <div class="badge">🚧 Under Maintenance</div>
+
+      <h1>Portfolio is Getting an Upgrade</h1>
+
+      <p>
+        I’m currently improving design, performance, and adding new projects.
+        Stay tuned — something better is coming.
+      </p>
+
+      <!-- Countdown -->
+      <div class="countdown">
+        <div><span id="days">00</span><small>Days</small></div>
+        <div><span id="hours">00</span><small>Hours</small></div>
+        <div><span id="minutes">00</span><small>Min</small></div>
+        <div><span id="seconds">00</span><small>Sec</small></div>
+      </div>
+
+      <!-- Email box -->
+      <div class="subscribe">
+        <input type="email" id="email" placeholder="Enter your email">
+        <button onclick="subscribe()">Notify Me</button>
+      </div>
+
+      <div class="status">⚡ Status: Upgrading UI & Backend</div>
+
+    </div>
+
+  </div>
+
+  <!-- Toast -->
+  <div id="toast">Subscribed successfully 🚀</div>
+
+<script>
+    // your code goes here
+// Countdown target date (change this)
+const launchDate = new Date("2026-07-01T00:00:00").getTime();
+
+const countdown = setInterval(() => {
+  const now = new Date().getTime();
+  const diff = launchDate - now;
+
+  if (diff < 0) {
+    clearInterval(countdown);
+    return;
+  }
+
+  document.getElementById("days").innerText = Math.floor(diff / (1000 * 60 * 60 * 24));
+  document.getElementById("hours").innerText = Math.floor((diff / (1000 * 60 * 60)) % 24);
+  document.getElementById("minutes").innerText = Math.floor((diff / (1000 * 60)) % 60);
+  document.getElementById("seconds").innerText = Math.floor((diff / 1000) % 60);
+
+}, 1000);
+
+// Subscribe function
+function subscribe() {
+  const email = document.getElementById("email").value;
+  const toast = document.getElementById("toast");
+
+  if (!email.includes("@")) {
+    alert("Enter valid email");
+    return;
+  }
+
+  toast.classList.add("show");
+
+  setTimeout(() => {
+    toast.classList.remove("show");
+  }, 3000);
+}
+</script>
+
+</body>
+</html>

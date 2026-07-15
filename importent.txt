@@ -1,0 +1,92 @@
+
+// kichu jnish add korte hoba //
+
+1. Animated fab icon
+
+2. AI chatbot integration--- edit
+
+3. Dark/light mode toggle---edit
+
+4. About Section btn edit logo add
+
+5. image change - 'HERO & ABOUT'  Section
+
+6. Navber  logo change
+
+7. Privacy Policy / Term And condition page add
+
+8. Portfolio prise box Section add
+
+9. Skill Section create- about er Portfolio
+     >>>Technology List :- 
+
+     >>Frontend--
+     >HTML
+     >CSS
+     >JavaScript
+     >React
+
+     >>Backend--
+     >Node.Js
+     >Express.js
+
+     >>DataBase--
+     >MySql
+     >MongoDB
+
+     >>Tools--
+     >Git
+     >GitHub
+     >VS Code
+
+10. Experience Section : create/add 
+     >Internship
+     >Job Experience
+     >Freelance Work
+     >Timeline Format
+
+11. Achievements/Certificates (  Corousal )
+
+12. CV make - and add cv downlode btn
+
+13. project card e - live demo , share btn add 
+
+14.  multi lavel language add Portfolio  Navber
+
+15. ai assistance can change the language :-
+    > say : change language 
+    >reply: choose language - bengali, hindi, english, urdu etc.
+    >say : bengali
+    >reply : all language change bengali
+
+16.  Edit - add advance features look in 'maintance page'  profesional and adbvance
+
+17.  kichu icon linke- [html,css,js,react,python,java ,sql,db, python ] full website er background e thake jno er mouse niya javer por aktu move kora side e , logo gulo aktu big er transparent hoba
+
+18.  navber a akta poster moto jhulbe jakhane time er date dakha jabe [poster ta jhulbe ]
+
+19.  Payment Getway integrate
+
+20. dashboard create
+
+21. Offer box
+
+22. text to speek
+
+23. modern our team carousal
+
+24. btn click popup
+
+
+
+
+
+
+
+-------------------------------    IMPORTANCE NOTICE    -------------------------- 
+
+*** contact form data sheet link -   
+https://docs.google.com/spreadsheets/d/1oTfCpn-LOmz3DQTePMW3oQZp3IXK9p76vzZb99qGv5o/edit?gid=0#gid=0
+
+***   <!-- under maintenance mode -->
+  <meta http-equiv="refresh" content="0;url=maintenance.html">  
